@@ -1,0 +1,48 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodAdmin | Panel administrativo</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>FoodAdmin</h1>
+        <p>Panel de administración</p>
+    </header>
+
+   <main>
+    <h2>Bienvenido a FoodAdmin</h2>
+    <button id="cerrarSesion">Cerrar sesión</button>
+    
+    <p>Sistema de administración de productos, categorías, países y usuarios.</p>
+
+    <section class="menu">
+        <a href="productos.html">Productos</a>
+        <a href="categorias.html">Categorías</a>
+        <a href="paises.html">Países</a>
+        <a href="usuarios.html">Usuarios</a>
+    </section>
+</main>
+
+<script>
+    const token = localStorage.getItem("token");
+    const usuario = JSON.parse(localStorage.getItem("usuario") || "null");
+
+    if (!token || !usuario || usuario.role !== "administrador") {
+        window.location.href = "login.html";
+    }
+
+    document.getElementById("cerrarSesion").addEventListener("click", () => {
+        localStorage.removeItem("token");
+        localStorage.removeItem("usuario");
+        window.location.href = "login.html";
+    });
+</script>
+
+</body>
+</html>

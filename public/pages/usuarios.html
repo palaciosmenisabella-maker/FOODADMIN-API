@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Usuarios | FoodAdmin</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>FoodAdmin</h1>
+        <p>Administración de usuarios</p>
+    </header>
+
+    <main>
+        <h2>Gestión de usuarios</h2>
+        <p>Registra, consulta, edita y elimina usuarios.</p>
+
+        <section class="form-producto">
+            <h3 id="tituloFormularioUsuario">Registrar usuario</h3>
+
+            <form id="formUsuario">
+                <label for="nombreUsuario">Nombre:</label>
+                <input type="text" id="nombreUsuario" required>
+
+                <label for="correoUsuario">Correo electrónico:</label>
+                <input type="email" id="correoUsuario" required>
+
+                <label for="contrasenaUsuario">Contraseña:</label>
+                <input type="password" id="contrasenaUsuario" minlength="6">
+
+                <label for="telefonoUsuario">Teléfono:</label>
+                <input type="text" id="telefonoUsuario">
+
+                <label for="rolUsuario">Rol:</label>
+                <select id="rolUsuario" required>
+                    <option value="cliente">Cliente</option>
+                    <option value="administrador">Administrador</option>
+                </select>
+
+                <p id="ayudaContrasena">
+                    La contraseña debe tener mínimo 6 caracteres.
+                </p>
+
+                <button type="submit" id="btnGuardarUsuario">
+                    Guardar usuario
+                </button>
+
+                <button type="button" id="btnCancelarUsuario" hidden>
+                    Cancelar edición
+                </button>
+            </form>
+
+            <p id="mensajeUsuario"></p>
+        </section>
+
+        <hr>
+
+        <h3>Usuarios registrados</h3>
+
+        <button type="button" id="btnCargarUsuarios">
+            Cargar usuarios
+        </button>
+
+        <div id="listaUsuarios"></div>
+
+        <p><a href="index.html">Volver al inicio</a></p>
+    </main>
+
+    <script src="../js/usuarios.js"></script>
+</body>
+</html>

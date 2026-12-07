@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categorías | FoodAdmin</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>FoodAdmin</h1>
+        <p>Administración de categorías</p>
+    </header>
+
+    <main>
+        <h2>Gestión de categorías</h2>
+        <p>Registra, consulta, edita y elimina categorías.</p>
+
+        <section class="form-producto">
+            <h3 id="tituloFormularioCategoria">Registrar categoría</h3>
+
+            <form id="formCategoria">
+                <label for="nombreCategoria">Nombre:</label>
+                <input type="text" id="nombreCategoria" required>
+
+                <label for="descripcionCategoria">Descripción:</label>
+                <textarea id="descripcionCategoria"></textarea>
+
+                <label for="imagenCategoria">Imagen (ruta o URL):</label>
+                <input type="text" id="imagenCategoria">
+
+                <button type="submit" id="btnGuardarCategoria">
+                    Guardar categoría
+                </button>
+
+                <button type="button" id="btnCancelarCategoria" hidden>
+                    Cancelar edición
+                </button>
+            </form>
+
+            <p id="mensajeCategoria"></p>
+        </section>
+
+        <hr>
+
+        <h3>Categorías registradas</h3>
+        <button type="button" id="btnCargarCategorias">
+            Cargar categorías
+        </button>
+
+        <div id="listaCategorias"></div>
+
+        <p><a href="index.html">Volver al inicio</a></p>
+    </main>
+
+    <script src="../js/categorias.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Países | FoodAdmin</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>FoodAdmin</h1>
+        <p>Administración de países</p>
+    </header>
+
+    <main>
+        <h2>Gestión de países</h2>
+        <p>Registra, consulta, edita y elimina países.</p>
+
+        <section class="form-producto">
+            <h3 id="tituloFormularioPais">Registrar país</h3>
+
+            <form id="formPais">
+                <label for="nombrePais">Nombre:</label>
+                <input type="text" id="nombrePais" required>
+
+                <label for="codigoPais">Código (ejemplo: CO):</label>
+                <input type="text" id="codigoPais" maxlength="3" required>
+
+                <label for="banderaPais">Bandera (emoji o URL):</label>
+                <input type="text" id="banderaPais">
+
+                <label for="imagenPais">Imagen (ruta o URL):</label>
+                <input type="text" id="imagenPais">
+
+                <button type="submit" id="btnGuardarPais">
+                    Guardar país
+                </button>
+
+                <button type="button" id="btnCancelarPais" hidden>
+                    Cancelar edición
+                </button>
+            </form>
+
+            <p id="mensajePais"></p>
+        </section>
+
+        <hr>
+
+        <h3>Países registrados</h3>
+        <button type="button" id="btnCargarPaises">
+            Cargar países
+        </button>
+
+        <div id="listaPaises"></div>
+
+        <p><a href="index.html">Volver al inicio</a></p>
+    </main>
+
+    <script src="../js/paises.js"></script>
+</body>
+</html>

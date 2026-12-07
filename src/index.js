@@ -10,6 +10,7 @@ const app = express();
 
 app.use(cors());
 app.use(express.json());
+app.use(express.static('public'));
 
 app.get('/', (req, res) => res.json({ success: true, message: 'API Food Delivery funcionando', docs: '/api/docs' }));
 

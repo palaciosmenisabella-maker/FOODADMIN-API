@@ -1,0 +1,274 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f7f4ef;
+    color: #333;
+    min-height: 100vh;
+}
+
+/* ENCABEZADO */
+header {
+    background: linear-gradient(135deg, #721c18, #c94b3c);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+}
+
+header p {
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+/* CONTENIDO */
+main {
+    max-width: 1150px;
+    margin: 40px auto;
+    padding: 40px;
+    text-align: center;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.06);
+}
+
+h2 {
+    color: #8f241d;
+    font-size: 29px;
+    margin-bottom: 18px;
+}
+
+h3 {
+    color: #8f241d;
+    margin-bottom: 12px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+/* MENÚ PRINCIPAL */
+.menu {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.menu a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 145px;
+    background: linear-gradient(145deg, #fff8f0, #f9e9df);
+    color: #8f241d;
+    text-decoration: none;
+    padding: 30px 20px;
+    border: 1px solid #f0ddd3;
+    border-radius: 17px;
+    font-size: 21px;
+    font-weight: bold;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background: linear-gradient(135deg, #8f241d, #c94b3c);
+    color: white;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(143,36,29,0.2);
+}
+
+/* BOTONES */
+button {
+    background: #b83227;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 15px 5px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #8f241d;
+    transform: translateY(-2px);
+}
+
+/* CERRAR SESIÓN */
+#cerrarSesion {
+    background: #444;
+    margin: 15px 0 25px;
+}
+
+#cerrarSesion:hover {
+    background: #222;
+}
+
+/* TARJETAS DE RESULTADOS */
+#listaProductos,
+#listaCategorias,
+#listaPaises,
+#listaUsuarios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    margin-top: 30px;
+    text-align: left;
+}
+
+#listaProductos > div,
+#listaCategorias > div,
+#listaPaises > div,
+#listaUsuarios > div {
+    background: #fffaf6;
+    padding: 22px;
+    border-radius: 14px;
+    border: 1px solid #f0e2d9;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+#listaProductos > div:hover,
+#listaCategorias > div:hover,
+#listaPaises > div:hover,
+#listaUsuarios > div:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 7px 18px rgba(0,0,0,0.10);
+}
+
+/* FORMULARIOS */
+input {
+    width: 100%;
+    max-width: 380px;
+    padding: 13px;
+    margin: 10px auto;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+/* ENLACES */
+a {
+    color: #a52e25;
+}
+
+main > p:last-child {
+    margin-top: 30px;
+}
+
+/* IMÁGENES */
+.imagen-producto {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* ADAPTACIÓN A CELULARES */
+@media (max-width: 600px) {
+    main {
+        margin: 15px;
+        padding: 22px;
+    }
+
+    header h1 {
+        font-size: 29px;
+    }
+
+    .menu {
+        grid-template-columns: 1fr;
+    }
+
+    .menu a {
+        min-height: 110px;
+    }
+
+    #listaProductos,
+    #listaCategorias,
+    #listaPaises,
+    #listaUsuarios {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* FORMULARIO DE PRODUCTOS */
+.form-producto {
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 25px;
+    background: #fffaf6;
+    border: 1px solid #f0e2d9;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.form-producto h3 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.form-producto label {
+    display: block;
+    font-weight: bold;
+    color: #6f2923;
+    margin-top: 12px;
+}
+
+.form-producto input,
+.form-producto select,
+.form-producto textarea {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    padding: 12px;
+    margin: 7px 0 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font: inherit;
+}
+
+.form-producto textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.form-producto .disponibilidad {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.form-producto .disponibilidad input {
+    width: auto;
+    margin: 0;
+}
+
+.form-producto button[hidden] {
+    display: none;
+}
+
+#mensajeProducto {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
